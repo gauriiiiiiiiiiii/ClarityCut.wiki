@@ -65,6 +65,8 @@
 **How did you deploy ClarityCut?**
  Deployed via Netlify. I ran npm run build to generate an optimized dist folder and connected the GitHub repo to Netlify for automatic deployments on push.
 
+--- 
+
 **Scalability & Future Enhancements**
 
 **How would you scale ClarityCut for heavy traffic?** 
@@ -72,6 +74,8 @@
 
 **What future features would you add?** 
  Multi-language summarization. Export to PDF/Text. Dark mode toggle. OAuth login to sync history across devices.
+
+--- 
 
 **React & Redux Specifics**
 
