@@ -1,4 +1,5 @@
-# **ClarityCut – Cuts Through Clutter to Bring Clarity**  ClarityCut is a modern, lightning-fast web app that leverages OpenAI GPT-4 to summarize articles in seconds. Paste any article link, and ClarityCut distills the content into clear, concise nuggets of knowledge. The app is built for speed, clarity, and a delightful user experience.
+# **ClarityCut – Cuts Through Clutter to Bring Clarity**  
+ClarityCut is a modern, lightning-fast web app that leverages OpenAI GPT-4 to summarize articles in seconds. Paste any article link, and ClarityCut distills the content into clear, concise nuggets of knowledge. The app is built for speed, clarity, and a delightful user experience.
 
 **Project Structure**  
 ClarityCut/  
