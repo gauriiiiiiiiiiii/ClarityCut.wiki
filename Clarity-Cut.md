@@ -85,6 +85,8 @@
 **How do you prevent unnecessary re-renders in React?** 
  I use React.memo for pure components, selector memoization in Redux, and RTK Query’s automatic caching to avoid refetching unchanged data.
 
+--- 
+
 **Security & Edge Cases**
 
 **How do you handle malicious URLs or invalid inputs?**  
@@ -92,6 +94,8 @@ Validate the URL format using regex before making API calls and sanitize the inp
 
 **Could this app work offline?** 
  Yes, partially — users can still access summaries saved in localStorage, but new summaries require an internet connection. 
+
+--- 
 
 **What is your project about?**  
  ClarityCut is a React-based web app that summarizes long articles into concise takeaways using OpenAI’s GPT-4 via RapidAPI. It allows users to paste a link and get a clear, human-like summary in seconds.
